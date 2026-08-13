@@ -25,6 +25,6 @@ Biografia
 - Estudando continuamente sobre Game Design e Game Development.
 
 ## Perfis e Plataformas de Contato
-- [Portfólio do Notio (Projetos e Documentações)](https://scratch-quicksand-989.notion.site/Portf-lio-de-Projetos-Thiago-3bb548c5b504805abc0cc77334f782e8)
+- [Portfólio do Notion (Projetos e Documentações)](https://scratch-quicksand-989.notion.site/Portf-lio-de-Projetos-Thiago-3bb548c5b504805abc0cc77334f782e8)
 - [Linkedin](https://www.linkedin.com/in/thiago-pedrosa-a6b23a27a/)
 - E-mail: thiagopedrosa71@gmail.com
